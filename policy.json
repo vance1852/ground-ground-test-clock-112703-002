@@ -1,0 +1,25 @@
+{
+  "reference_unit": "ms",
+  "pair_tolerance_ms": 35,
+  "required": [
+    "wheel",
+    "tow"
+  ],
+  "phases": [
+    {
+      "id": "slow",
+      "start": 10000,
+      "end": 10225
+    },
+    {
+      "id": "loaded",
+      "start": 10225,
+      "end": 10600
+    },
+    {
+      "id": "return",
+      "start": 20000,
+      "end": 20200
+    }
+  ]
+}

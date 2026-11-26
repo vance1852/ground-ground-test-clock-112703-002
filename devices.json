@@ -1,0 +1,20 @@
+{
+  "hub": {
+    "kind": "reference"
+  },
+  "wheel": {
+    "tick_mod": 256,
+    "period_ms": 10,
+    "ppm": 150,
+    "gap_ticks": 20
+  },
+  "tow": {
+    "tick_mod": 1024,
+    "period_ms": 5,
+    "ppm": 250,
+    "gap_ticks": 40
+  },
+  "dispatch": {
+    "kind": "trial_desk"
+  }
+}

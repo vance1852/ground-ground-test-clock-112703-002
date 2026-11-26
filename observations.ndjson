@@ -1,0 +1,22 @@
+{"seq": 1, "device": "hub", "kind": "ground", "at_ms": 10000, "pulse": "s1", "err_ms": 8}
+{"seq": 2, "device": "wheel", "kind": "sync", "boot": "W0", "tick": 240, "pulse": "s1", "refs": [1]}
+{"seq": 3, "device": "tow", "kind": "sync", "boot": "T0", "tick": 802, "pulse": "s1", "refs": [1]}
+{"seq": 4, "device": "dispatch", "kind": "issue", "at_ms": 10310, "draft": "TR-9", "phase": "slow", "sources": {"wheel": {"boot": "W0", "sample": 19}, "tow": {"boot": "T0", "sample": 44}}}
+{"seq": 5, "device": "wheel", "kind": "batch", "boot": "W0", "tick": 250, "first": 17, "step_ticks": 4, "values": [11, 18, 24, 13]}
+{"seq": 6, "device": "tow", "kind": "batch", "boot": "T0", "tick": 830, "first": 43, "step_ticks": 8, "values": [90, 150, 82, 74]}
+{"seq": 7, "device": "hub", "kind": "ground", "at_ms": 10220, "pulse": "s2", "err_ms": 4}
+{"seq": 8, "device": "wheel", "kind": "sync", "boot": "W0", "tick": 6, "pulse": "s2", "refs": [7]}
+{"seq": 9, "device": "tow", "kind": "sync", "boot": "T0", "tick": 846, "pulse": "s2", "refs": [7]}
+{"seq": 10, "device": "wheel", "kind": "close", "boot": "W0", "first": 17, "last": 21, "refs": [5]}
+{"seq": 11, "device": "tow", "kind": "batch", "boot": "T0", "tick": 866, "first": 47, "step_ticks": 8, "values": [73, 75, 82, 88, 85, 60]}
+{"seq": 12, "device": "tow", "kind": "close", "boot": "T0", "first": 43, "last": 52, "refs": [6, 11]}
+{"seq": 13, "device": "wheel", "kind": "reboot", "boot": "W1", "tick": 6}
+{"seq": 14, "device": "wheel", "kind": "batch", "boot": "W1", "tick": 6, "first": 1, "step_ticks": 5, "values": [8, 9, 10], "refs": [13]}
+{"seq": 15, "device": "dispatch", "kind": "handoff", "at_ms": 11800, "old_end": 10225, "new_end": 10174, "left": "slow", "right": "loaded", "refs": [4]}
+{"seq": 16, "device": "hub", "kind": "ground", "at_ms": 20000, "pulse": "s3", "err_ms": 2}
+{"seq": 17, "device": "wheel", "kind": "sync", "boot": "W1", "tick": 6, "pulse": "s3", "refs": [13, 16]}
+{"seq": 18, "device": "tow", "kind": "sync", "boot": "T1", "tick": 72, "pulse": "s3", "refs": [16]}
+{"seq": 19, "device": "wheel", "kind": "batch", "boot": "W1", "tick": 21, "first": 4, "step_ticks": 5, "values": [11, 10, 9], "refs": [17]}
+{"seq": 20, "device": "tow", "kind": "batch", "boot": "T1", "tick": 72, "first": 1, "step_ticks": 10, "values": [81, 84, 70, 62, 45], "refs": [18]}
+{"seq": 21, "device": "wheel", "kind": "close", "boot": "W1", "first": 1, "last": 6, "refs": [14, 19]}
+{"seq": 22, "device": "tow", "kind": "close", "boot": "T1", "first": 1, "last": 5, "refs": [20]}
