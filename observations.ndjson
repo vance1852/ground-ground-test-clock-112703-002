@@ -20,3 +20,5 @@
 {"seq": 20, "device": "tow", "kind": "batch", "boot": "T1", "tick": 72, "first": 1, "step_ticks": 10, "values": [81, 84, 70, 62, 45], "refs": [18]}
 {"seq": 21, "device": "wheel", "kind": "close", "boot": "W1", "first": 1, "last": 6, "refs": [14, 19]}
 {"seq": 22, "device": "tow", "kind": "close", "boot": "T1", "first": 1, "last": 5, "refs": [20]}
+{"seq": 23, "device": "wheel", "kind": "batch", "boot": "W1", "tick": 10, "first": 21, "step_ticks": 4, "values": [16], "packet": "w-77", "arrived_ms": 20840}
+{"seq": 24, "device": "wheel", "kind": "retag", "packet": "w-77", "from_boot": "W1", "to_boot": "W0", "arrived_ms": 20855, "refs": [8, 23]}
