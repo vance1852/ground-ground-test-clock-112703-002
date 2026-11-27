@@ -1,0 +1,105 @@
+{
+  "schema": "trialdesk.session/v1",
+  "url": "http://127.0.0.1:33049",
+  "cursor": 8,
+  "rows": [
+    {
+      "seq": 1,
+      "device": "hub",
+      "kind": "ground",
+      "at_ms": 10000,
+      "pulse": "s1",
+      "err_ms": 8
+    },
+    {
+      "seq": 2,
+      "device": "wheel",
+      "kind": "sync",
+      "boot": "W0",
+      "tick": 240,
+      "pulse": "s1",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "seq": 3,
+      "device": "tow",
+      "kind": "sync",
+      "boot": "T0",
+      "tick": 802,
+      "pulse": "s1",
+      "refs": [
+        1
+      ]
+    },
+    {
+      "seq": 4,
+      "device": "dispatch",
+      "kind": "issue",
+      "at_ms": 10310,
+      "draft": "TR-9",
+      "phase": "slow",
+      "sources": {
+        "wheel": {
+          "boot": "W0",
+          "sample": 19
+        },
+        "tow": {
+          "boot": "T0",
+          "sample": 44
+        }
+      }
+    },
+    {
+      "seq": 5,
+      "device": "wheel",
+      "kind": "batch",
+      "boot": "W0",
+      "tick": 250,
+      "first": 17,
+      "step_ticks": 4,
+      "values": [
+        11,
+        18,
+        24,
+        13
+      ]
+    },
+    {
+      "seq": 6,
+      "device": "tow",
+      "kind": "batch",
+      "boot": "T0",
+      "tick": 830,
+      "first": 43,
+      "step_ticks": 8,
+      "values": [
+        90,
+        150,
+        82,
+        74
+      ]
+    },
+    {
+      "seq": 7,
+      "device": "hub",
+      "kind": "ground",
+      "at_ms": 10220,
+      "pulse": "s2",
+      "err_ms": 4
+    },
+    {
+      "seq": 8,
+      "device": "wheel",
+      "kind": "sync",
+      "boot": "W0",
+      "tick": 6,
+      "pulse": "s2",
+      "refs": [
+        7
+      ]
+    }
+  ],
+  "updated_at_ms": 1795749794958
+}

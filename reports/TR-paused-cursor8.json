@@ -1,0 +1,3756 @@
+{
+  "schema": "trialdesk.report/v1",
+  "evidence": {
+    "upto_seq": 8,
+    "rows_considered": 8,
+    "max_seq": 8,
+    "retags_applied": [],
+    "handoffs_applied": []
+  },
+  "policy": {
+    "reference_unit": "ms",
+    "pair_tolerance_ms": 35.0,
+    "required": [
+      "wheel",
+      "tow"
+    ]
+  },
+  "schedule": {
+    "phases": [
+      {
+        "id": "slow",
+        "start": 10000,
+        "end": 10225
+      },
+      {
+        "id": "loaded",
+        "start": 10225,
+        "end": 10600
+      },
+      {
+        "id": "return",
+        "start": 20000,
+        "end": 20200
+      }
+    ],
+    "handoffs": []
+  },
+  "clocks": {
+    "tow/T0": {
+      "coordinate": "tow/T0",
+      "device": "tow",
+      "boot": "T0",
+      "caps": {
+        "tick_mod": 1024,
+        "period_ms": 5,
+        "ppm": 250,
+        "gap_ticks": 40,
+        "sample_error_ms": 0.0
+      },
+      "anchor_count": 1,
+      "anchors": [
+        {
+          "pulse": "s1",
+          "local_tick": 802.0,
+          "reference_ms": 10000.0,
+          "err_ms": 8.0,
+          "seq_sync": 3,
+          "seq_ground": 1
+        }
+      ],
+      "reboot_declarations": [],
+      "timeable": true
+    },
+    "wheel/W0": {
+      "coordinate": "wheel/W0",
+      "device": "wheel",
+      "boot": "W0",
+      "caps": {
+        "tick_mod": 256,
+        "period_ms": 10,
+        "ppm": 150,
+        "gap_ticks": 20,
+        "sample_error_ms": 0.0
+      },
+      "anchor_count": 2,
+      "anchors": [
+        {
+          "pulse": "s1",
+          "local_tick": 240.0,
+          "reference_ms": 10000.0,
+          "err_ms": 8.0,
+          "seq_sync": 2,
+          "seq_ground": 1
+        },
+        {
+          "pulse": "s2",
+          "local_tick": 6.0,
+          "reference_ms": 10220.0,
+          "err_ms": 4.0,
+          "seq_sync": 8,
+          "seq_ground": 7
+        }
+      ],
+      "reboot_declarations": [],
+      "timeable": true
+    }
+  },
+  "samples": [
+    {
+      "device": "tow",
+      "boot": "T0",
+      "sample": 43,
+      "coordinate": "tow/T0#43",
+      "observations": [
+        {
+          "value": 90,
+          "seq": 6,
+          "packet": null,
+          "raw_tick": 830.0,
+          "step_ticks": 8,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 90,
+      "conflict": false,
+      "raw_tick": 830.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10131.965,
+        10148.035
+      ],
+      "mid_ms": 10140.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 3,
+          "coordinate_tick": 830.0,
+          "delta_ticks": 28.0,
+          "interval_ms": [
+            10131.965,
+            10148.035
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "tow",
+      "boot": "T0",
+      "sample": 44,
+      "coordinate": "tow/T0#44",
+      "observations": [
+        {
+          "value": 150,
+          "seq": 6,
+          "packet": null,
+          "raw_tick": 838.0,
+          "step_ticks": 8,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 150,
+      "conflict": false,
+      "raw_tick": 838.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10171.955,
+        10188.045
+      ],
+      "mid_ms": 10180.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 3,
+          "coordinate_tick": 838.0,
+          "delta_ticks": 36.0,
+          "interval_ms": [
+            10171.955,
+            10188.045
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "tow",
+      "boot": "T0",
+      "sample": 45,
+      "coordinate": "tow/T0#45",
+      "observations": [
+        {
+          "value": 82,
+          "seq": 6,
+          "packet": null,
+          "raw_tick": 846.0,
+          "step_ticks": 8,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 82,
+      "conflict": false,
+      "raw_tick": 846.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10211.945,
+        10228.055
+      ],
+      "mid_ms": 10220.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 3,
+          "coordinate_tick": 846.0,
+          "delta_ticks": 44.0,
+          "interval_ms": [
+            10211.945,
+            10228.055
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "boundary",
+      "possible_phases": [
+        "slow",
+        "loaded"
+      ],
+      "possible_locations": [
+        "slow",
+        "loaded"
+      ],
+      "assured_phase": null,
+      "crosses_boundary": true,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "tow",
+      "boot": "T0",
+      "sample": 46,
+      "coordinate": "tow/T0#46",
+      "observations": [
+        {
+          "value": 74,
+          "seq": 6,
+          "packet": null,
+          "raw_tick": 854.0,
+          "step_ticks": 8,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 74,
+      "conflict": false,
+      "raw_tick": 854.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10251.935,
+        10268.065
+      ],
+      "mid_ms": 10260.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 3,
+          "coordinate_tick": 854.0,
+          "delta_ticks": 52.0,
+          "interval_ms": [
+            10251.935,
+            10268.065
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "loaded"
+      ],
+      "possible_locations": [
+        "loaded"
+      ],
+      "assured_phase": "loaded",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 17,
+      "coordinate": "wheel/W0#17",
+      "observations": [
+        {
+          "value": 11,
+          "seq": 5,
+          "packet": null,
+          "raw_tick": 250.0,
+          "step_ticks": 4,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 11,
+      "conflict": false,
+      "raw_tick": 250.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10095.982,
+        10104.018
+      ],
+      "mid_ms": 10100.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 2,
+          "coordinate_tick": 250.0,
+          "delta_ticks": 10.0,
+          "interval_ms": [
+            10091.985,
+            10108.015
+          ]
+        },
+        {
+          "pulse": "s2",
+          "anchor_seq": 8,
+          "coordinate_tick": -6.0,
+          "delta_ticks": -12.0,
+          "interval_ms": [
+            10095.982,
+            10104.018
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 18,
+      "coordinate": "wheel/W0#18",
+      "observations": [
+        {
+          "value": 18,
+          "seq": 5,
+          "packet": null,
+          "raw_tick": 254.0,
+          "step_ticks": 4,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 18,
+      "conflict": false,
+      "raw_tick": 254.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10135.988,
+        10144.012
+      ],
+      "mid_ms": 10140.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 2,
+          "coordinate_tick": 254.0,
+          "delta_ticks": 14.0,
+          "interval_ms": [
+            10131.979,
+            10148.021
+          ]
+        },
+        {
+          "pulse": "s2",
+          "anchor_seq": 8,
+          "coordinate_tick": -2.0,
+          "delta_ticks": -8.0,
+          "interval_ms": [
+            10135.988,
+            10144.012
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 19,
+      "coordinate": "wheel/W0#19",
+      "observations": [
+        {
+          "value": 24,
+          "seq": 5,
+          "packet": null,
+          "raw_tick": 258.0,
+          "step_ticks": 4,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 24,
+      "conflict": false,
+      "raw_tick": 258.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10175.994,
+        10184.006
+      ],
+      "mid_ms": 10180.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 2,
+          "coordinate_tick": 258.0,
+          "delta_ticks": 18.0,
+          "interval_ms": [
+            10171.973,
+            10188.027
+          ]
+        },
+        {
+          "pulse": "s2",
+          "anchor_seq": 8,
+          "coordinate_tick": 2.0,
+          "delta_ticks": -4.0,
+          "interval_ms": [
+            10175.994,
+            10184.006
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    },
+    {
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 20,
+      "coordinate": "wheel/W0#20",
+      "observations": [
+        {
+          "value": 13,
+          "seq": 5,
+          "packet": null,
+          "raw_tick": 262.0,
+          "step_ticks": 4,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "value": 13,
+      "conflict": false,
+      "raw_tick": 262.0,
+      "tick_conflict": false,
+      "deliveries": 1,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ],
+      "interval_status": "anchored",
+      "interval_ms": [
+        10216.0,
+        10224.0
+      ],
+      "mid_ms": 10220.0,
+      "interval_audit": [
+        {
+          "pulse": "s1",
+          "anchor_seq": 2,
+          "coordinate_tick": 262.0,
+          "delta_ticks": 22.0,
+          "interval_ms": [
+            10211.967,
+            10228.033
+          ]
+        },
+        {
+          "pulse": "s2",
+          "anchor_seq": 8,
+          "coordinate_tick": 6.0,
+          "delta_ticks": 0.0,
+          "interval_ms": [
+            10216.0,
+            10224.0
+          ]
+        }
+      ],
+      "interval_conflict": false,
+      "status": "assured",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "assured_phase": "slow",
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null
+    }
+  ],
+  "sample_index": {
+    "tow/T0#43": {
+      "coordinate": "tow/T0#43",
+      "device": "tow",
+      "boot": "T0",
+      "sample": 43,
+      "value": 90,
+      "conflict": false,
+      "interval_ms": [
+        10131.965,
+        10148.035
+      ],
+      "mid_ms": 10140.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "tow/T0#44": {
+      "coordinate": "tow/T0#44",
+      "device": "tow",
+      "boot": "T0",
+      "sample": 44,
+      "value": 150,
+      "conflict": false,
+      "interval_ms": [
+        10171.955,
+        10188.045
+      ],
+      "mid_ms": 10180.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "tow/T0#45": {
+      "coordinate": "tow/T0#45",
+      "device": "tow",
+      "boot": "T0",
+      "sample": 45,
+      "value": 82,
+      "conflict": false,
+      "interval_ms": [
+        10211.945,
+        10228.055
+      ],
+      "mid_ms": 10220.0,
+      "interval_status": "anchored",
+      "assured_phase": null,
+      "possible_phases": [
+        "slow",
+        "loaded"
+      ],
+      "possible_locations": [
+        "slow",
+        "loaded"
+      ],
+      "crosses_boundary": true,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "tow/T0#46": {
+      "coordinate": "tow/T0#46",
+      "device": "tow",
+      "boot": "T0",
+      "sample": 46,
+      "value": 74,
+      "conflict": false,
+      "interval_ms": [
+        10251.935,
+        10268.065
+      ],
+      "mid_ms": 10260.0,
+      "interval_status": "anchored",
+      "assured_phase": "loaded",
+      "possible_phases": [
+        "loaded"
+      ],
+      "possible_locations": [
+        "loaded"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 6,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "wheel/W0#17": {
+      "coordinate": "wheel/W0#17",
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 17,
+      "value": 11,
+      "conflict": false,
+      "interval_ms": [
+        10095.982,
+        10104.018
+      ],
+      "mid_ms": 10100.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "wheel/W0#18": {
+      "coordinate": "wheel/W0#18",
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 18,
+      "value": 18,
+      "conflict": false,
+      "interval_ms": [
+        10135.988,
+        10144.012
+      ],
+      "mid_ms": 10140.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "wheel/W0#19": {
+      "coordinate": "wheel/W0#19",
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 19,
+      "value": 24,
+      "conflict": false,
+      "interval_ms": [
+        10175.994,
+        10184.006
+      ],
+      "mid_ms": 10180.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    },
+    "wheel/W0#20": {
+      "coordinate": "wheel/W0#20",
+      "device": "wheel",
+      "boot": "W0",
+      "sample": 20,
+      "value": 13,
+      "conflict": false,
+      "interval_ms": [
+        10216.0,
+        10224.0
+      ],
+      "mid_ms": 10220.0,
+      "interval_status": "anchored",
+      "assured_phase": "slow",
+      "possible_phases": [
+        "slow"
+      ],
+      "possible_locations": [
+        "slow"
+      ],
+      "crosses_boundary": false,
+      "arrived_ms": null,
+      "lateness_ms": null,
+      "provenance": [
+        {
+          "seq": 5,
+          "packet": null,
+          "arrived_ms": null,
+          "refs": [],
+          "retagged": false,
+          "original_boot": null,
+          "retag_seq": null
+        }
+      ]
+    }
+  },
+  "continuity": {
+    "tow/T0": {
+      "runs": [
+        {
+          "first": 43,
+          "last": 46,
+          "count": 4
+        }
+      ],
+      "gaps": [],
+      "actual_range": {
+        "first": 43,
+        "last": 46
+      }
+    },
+    "wheel/W0": {
+      "runs": [
+        {
+          "first": 17,
+          "last": 20,
+          "count": 4
+        }
+      ],
+      "gaps": [],
+      "actual_range": {
+        "first": 17,
+        "last": 20
+      }
+    }
+  },
+  "close_checks": [],
+  "pairs": [
+    {
+      "a": "wheel/W0#18",
+      "b": "tow/T0#43",
+      "min_distance_ms": 0.0,
+      "max_distance_ms": 12.047,
+      "center_delta_ms": 0.0,
+      "possible": true,
+      "assured": true,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": true,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": true,
+      "confident_merge": true
+    },
+    {
+      "a": "wheel/W0#19",
+      "b": "tow/T0#44",
+      "min_distance_ms": 0.0,
+      "max_distance_ms": 12.051,
+      "center_delta_ms": 0.0,
+      "possible": true,
+      "assured": true,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": true,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": true,
+      "confident_merge": true
+    },
+    {
+      "a": "wheel/W0#20",
+      "b": "tow/T0#45",
+      "min_distance_ms": 0.0,
+      "max_distance_ms": 12.055,
+      "center_delta_ms": 0.0,
+      "possible": true,
+      "assured": true,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow",
+        "loaded"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": null,
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": true,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#20",
+      "b": "tow/T0#46",
+      "min_distance_ms": 27.935,
+      "max_distance_ms": 52.065,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "loaded"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "loaded",
+      "same_phase_assured": false,
+      "common_possible_phases": [],
+      "unique": false,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#19",
+      "b": "tow/T0#45",
+      "min_distance_ms": 27.939,
+      "max_distance_ms": 52.061,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow",
+        "loaded"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": null,
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": false,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#18",
+      "b": "tow/T0#44",
+      "min_distance_ms": 27.943,
+      "max_distance_ms": 52.057,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": false,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#17",
+      "b": "tow/T0#43",
+      "min_distance_ms": 27.947,
+      "max_distance_ms": 52.053,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": false,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#20",
+      "b": "tow/T0#44",
+      "min_distance_ms": 27.955,
+      "max_distance_ms": 52.045,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": false,
+      "confident_merge": false
+    },
+    {
+      "a": "wheel/W0#19",
+      "b": "tow/T0#43",
+      "min_distance_ms": 27.959,
+      "max_distance_ms": 52.041,
+      "center_delta_ms": 40.0,
+      "possible": true,
+      "assured": false,
+      "tolerance_ms": 35.0,
+      "a_phases": [
+        "slow"
+      ],
+      "b_phases": [
+        "slow"
+      ],
+      "a_assured_phase": "slow",
+      "b_assured_phase": "slow",
+      "same_phase_assured": false,
+      "common_possible_phases": [
+        "slow"
+      ],
+      "unique": false,
+      "confident_merge": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "slow",
+      "start": 10000,
+      "end": 10225,
+      "status": "deliverable_with_holds",
+      "deliverable": true,
+      "joint_peak_verifiable": true,
+      "devices": {
+        "wheel": {
+          "boots": [
+            "W0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "wheel/W0#17",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 17,
+              "value": 11,
+              "conflict": false,
+              "interval_ms": [
+                10095.982,
+                10104.018
+              ],
+              "mid_ms": 10100.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#18",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 18,
+              "value": 18,
+              "conflict": false,
+              "interval_ms": [
+                10135.988,
+                10144.012
+              ],
+              "mid_ms": 10140.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#19",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 19,
+              "value": 24,
+              "conflict": false,
+              "interval_ms": [
+                10175.994,
+                10184.006
+              ],
+              "mid_ms": 10180.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#20",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 20,
+              "value": 13,
+              "conflict": false,
+              "interval_ms": [
+                10216.0,
+                10224.0
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 4,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 17,
+                  "last": 20,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 17,
+                "last": 20
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [
+            "T0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "tow/T0#43",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 43,
+              "value": 90,
+              "conflict": false,
+              "interval_ms": [
+                10131.965,
+                10148.035
+              ],
+              "mid_ms": 10140.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "tow/T0#44",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 44,
+              "value": 150,
+              "conflict": false,
+              "interval_ms": [
+                10171.955,
+                10188.045
+              ],
+              "mid_ms": 10180.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [
+            {
+              "coordinate": "tow/T0#45",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 45,
+              "value": 82,
+              "conflict": false,
+              "interval_ms": [
+                10211.945,
+                10228.055
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": null,
+              "possible_phases": [
+                "slow",
+                "loaded"
+              ],
+              "possible_locations": [
+                "slow",
+                "loaded"
+              ],
+              "crosses_boundary": true,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "count_assured": 2,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 43,
+                  "last": 46,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 43,
+                "last": 46
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#43",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.047,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#44",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.051,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        }
+      ],
+      "phase_uncertain_pairs": [
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#45",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.055,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": false
+        }
+      ],
+      "weak_pairs": [
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#45",
+          "min_distance_ms": 27.939,
+          "max_distance_ms": 52.061,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.943,
+          "max_distance_ms": 52.057,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#17",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.947,
+          "max_distance_ms": 52.053,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.955,
+          "max_distance_ms": 52.045,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.959,
+          "max_distance_ms": 52.041,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        }
+      ],
+      "possible_pairs": [
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#45",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.055,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#45",
+          "min_distance_ms": 27.939,
+          "max_distance_ms": 52.061,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.943,
+          "max_distance_ms": 52.057,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#17",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.947,
+          "max_distance_ms": 52.053,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.955,
+          "max_distance_ms": 52.045,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.959,
+          "max_distance_ms": 52.041,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        }
+      ],
+      "peaks": {
+        "per_device": {
+          "wheel": {
+            "value": 24,
+            "coordinates": [
+              "wheel/W0#19"
+            ],
+            "assured_phase": "slow",
+            "boundary_samples_with_higher_value": [],
+            "peak_is_stable": true
+          },
+          "tow": {
+            "value": 150,
+            "coordinates": [
+              "tow/T0#44"
+            ],
+            "assured_phase": "slow",
+            "boundary_samples_with_higher_value": [],
+            "peak_is_stable": true
+          }
+        },
+        "joint_peak": {
+          "phase": "slow",
+          "values": {
+            "wheel": 24,
+            "tow": 150
+          },
+          "coordinates": {
+            "wheel": "wheel/W0#19",
+            "tow": "tow/T0#44"
+          },
+          "pair": {
+            "a": "wheel/W0#19",
+            "b": "tow/T0#44",
+            "min_distance_ms": 0.0,
+            "max_distance_ms": 12.051,
+            "center_delta_ms": 0.0,
+            "possible": true,
+            "assured": true,
+            "tolerance_ms": 35.0,
+            "a_phases": [
+              "slow"
+            ],
+            "b_phases": [
+              "slow"
+            ],
+            "a_assured_phase": "slow",
+            "b_assured_phase": "slow",
+            "same_phase_assured": true,
+            "common_possible_phases": [
+              "slow"
+            ],
+            "unique": true,
+            "confident_merge": true
+          },
+          "conclusion": "在工况 slow 内，wheel/W0#19=24 与 tow/T0#44=150 为允许误差 ±35.0ms 内唯一可保证对齐的同段联合峰值",
+          "provenance": [
+            "wheel/W0#19",
+            "tow/T0#44"
+          ]
+        },
+        "strongest_confident_pair": {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#43",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.047,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        },
+        "note": null
+      },
+      "blockers": [],
+      "holds": [
+        {
+          "code": "boundary_interval",
+          "device": "tow",
+          "phase": "slow",
+          "message": "tow/T0#45 时间区间 [10211.945, 10228.055] 跨越工况边界，可能工况=['slow', 'loaded']",
+          "coordinates": [
+            "tow/T0#45"
+          ],
+          "interval_ms": [
+            10211.945,
+            10228.055
+          ],
+          "await": [
+            "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+          ]
+        }
+      ],
+      "awaiting": [
+        "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+      ],
+      "citation_refs": [
+        {
+          "draft": "TR-9",
+          "issue_seq": 4,
+          "status": "upheld",
+          "needs_reverification": false
+        }
+      ]
+    },
+    {
+      "id": "loaded",
+      "start": 10225,
+      "end": 10600,
+      "status": "blocked",
+      "deliverable": false,
+      "joint_peak_verifiable": false,
+      "devices": {
+        "wheel": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [
+            "T0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "tow/T0#46",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 46,
+              "value": 74,
+              "conflict": false,
+              "interval_ms": [
+                10251.935,
+                10268.065
+              ],
+              "mid_ms": 10260.0,
+              "interval_status": "anchored",
+              "assured_phase": "loaded",
+              "possible_phases": [
+                "loaded"
+              ],
+              "possible_locations": [
+                "loaded"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [
+            {
+              "coordinate": "tow/T0#45",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 45,
+              "value": 82,
+              "conflict": false,
+              "interval_ms": [
+                10211.945,
+                10228.055
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": null,
+              "possible_phases": [
+                "slow",
+                "loaded"
+              ],
+              "possible_locations": [
+                "slow",
+                "loaded"
+              ],
+              "crosses_boundary": true,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "count_assured": 1,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 43,
+                  "last": 46,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 43,
+                "last": 46
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [],
+      "phase_uncertain_pairs": [],
+      "weak_pairs": [],
+      "possible_pairs": [],
+      "peaks": {
+        "per_device": {
+          "wheel": null,
+          "tow": {
+            "value": 74,
+            "coordinates": [
+              "tow/T0#46"
+            ],
+            "assured_phase": "loaded",
+            "boundary_samples_with_higher_value": [
+              {
+                "coordinate": "tow/T0#45",
+                "value": 82,
+                "interval_ms": [
+                  10211.945,
+                  10228.055
+                ],
+                "possible_phases": [
+                  "slow",
+                  "loaded"
+                ]
+              }
+            ],
+            "peak_is_stable": false
+          }
+        },
+        "joint_peak": null,
+        "strongest_confident_pair": null,
+        "note": "各通道峰值样本未在允许误差内 assured 配对，不能作出多通道同段峰值结论"
+      },
+      "blockers": [
+        {
+          "code": "no_channel_evidence",
+          "device": "wheel",
+          "phase": "loaded",
+          "message": "wheel 在工况 loaded 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "wheel 在 loaded 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_confident_cross_channel_pair",
+          "phase": "loaded",
+          "message": "工况 loaded 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对",
+          "await": [
+            "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "code": "boundary_interval",
+          "device": "tow",
+          "phase": "loaded",
+          "message": "tow/T0#45 时间区间 [10211.945, 10228.055] 跨越工况边界，可能工况=['slow', 'loaded']",
+          "coordinates": [
+            "tow/T0#45"
+          ],
+          "interval_ms": [
+            10211.945,
+            10228.055
+          ],
+          "await": [
+            "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+          ]
+        }
+      ],
+      "awaiting": [
+        "wheel 在 loaded 时段的 batch 数值、close 交付或对应对时锚点",
+        "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界",
+        "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+      ]
+    },
+    {
+      "id": "return",
+      "start": 20000,
+      "end": 20200,
+      "status": "blocked",
+      "deliverable": false,
+      "joint_peak_verifiable": false,
+      "devices": {
+        "wheel": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [],
+      "phase_uncertain_pairs": [],
+      "weak_pairs": [],
+      "possible_pairs": [],
+      "peaks": {
+        "per_device": {
+          "wheel": null,
+          "tow": null
+        },
+        "joint_peak": null,
+        "strongest_confident_pair": null,
+        "note": "各通道峰值样本未在允许误差内 assured 配对，不能作出多通道同段峰值结论"
+      },
+      "blockers": [
+        {
+          "code": "no_channel_evidence",
+          "device": "wheel",
+          "phase": "return",
+          "message": "wheel 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "wheel 在 return 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_channel_evidence",
+          "device": "tow",
+          "phase": "return",
+          "message": "tow 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "tow 在 return 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_confident_cross_channel_pair",
+          "phase": "return",
+          "message": "工况 return 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对",
+          "await": [
+            "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+          ]
+        }
+      ],
+      "holds": [],
+      "awaiting": [
+        "wheel 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+        "tow 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+        "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+      ]
+    }
+  ],
+  "phase_reports": [
+    {
+      "id": "slow",
+      "start": 10000,
+      "end": 10225,
+      "status": "deliverable_with_holds",
+      "deliverable": true,
+      "joint_peak_verifiable": true,
+      "devices": {
+        "wheel": {
+          "boots": [
+            "W0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "wheel/W0#17",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 17,
+              "value": 11,
+              "conflict": false,
+              "interval_ms": [
+                10095.982,
+                10104.018
+              ],
+              "mid_ms": 10100.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#18",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 18,
+              "value": 18,
+              "conflict": false,
+              "interval_ms": [
+                10135.988,
+                10144.012
+              ],
+              "mid_ms": 10140.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#19",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 19,
+              "value": 24,
+              "conflict": false,
+              "interval_ms": [
+                10175.994,
+                10184.006
+              ],
+              "mid_ms": 10180.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "wheel/W0#20",
+              "device": "wheel",
+              "boot": "W0",
+              "sample": 20,
+              "value": 13,
+              "conflict": false,
+              "interval_ms": [
+                10216.0,
+                10224.0
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 5,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 4,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 17,
+                  "last": 20,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 17,
+                "last": 20
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [
+            "T0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "tow/T0#43",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 43,
+              "value": 90,
+              "conflict": false,
+              "interval_ms": [
+                10131.965,
+                10148.035
+              ],
+              "mid_ms": 10140.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            },
+            {
+              "coordinate": "tow/T0#44",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 44,
+              "value": 150,
+              "conflict": false,
+              "interval_ms": [
+                10171.955,
+                10188.045
+              ],
+              "mid_ms": 10180.0,
+              "interval_status": "anchored",
+              "assured_phase": "slow",
+              "possible_phases": [
+                "slow"
+              ],
+              "possible_locations": [
+                "slow"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [
+            {
+              "coordinate": "tow/T0#45",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 45,
+              "value": 82,
+              "conflict": false,
+              "interval_ms": [
+                10211.945,
+                10228.055
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": null,
+              "possible_phases": [
+                "slow",
+                "loaded"
+              ],
+              "possible_locations": [
+                "slow",
+                "loaded"
+              ],
+              "crosses_boundary": true,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "count_assured": 2,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 43,
+                  "last": 46,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 43,
+                "last": 46
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#43",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.047,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#44",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.051,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        }
+      ],
+      "phase_uncertain_pairs": [
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#45",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.055,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": false
+        }
+      ],
+      "weak_pairs": [
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#45",
+          "min_distance_ms": 27.939,
+          "max_distance_ms": 52.061,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.943,
+          "max_distance_ms": 52.057,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#17",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.947,
+          "max_distance_ms": 52.053,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.955,
+          "max_distance_ms": 52.045,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.959,
+          "max_distance_ms": 52.041,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        }
+      ],
+      "possible_pairs": [
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#45",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.055,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#45",
+          "min_distance_ms": 27.939,
+          "max_distance_ms": 52.061,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow",
+            "loaded"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": null,
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.943,
+          "max_distance_ms": 52.057,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#17",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.947,
+          "max_distance_ms": 52.053,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#20",
+          "b": "tow/T0#44",
+          "min_distance_ms": 27.955,
+          "max_distance_ms": 52.045,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        },
+        {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#43",
+          "min_distance_ms": 27.959,
+          "max_distance_ms": 52.041,
+          "center_delta_ms": 40.0,
+          "possible": true,
+          "assured": false,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": false,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": false,
+          "confident_merge": false
+        }
+      ],
+      "peaks": {
+        "per_device": {
+          "wheel": {
+            "value": 24,
+            "coordinates": [
+              "wheel/W0#19"
+            ],
+            "assured_phase": "slow",
+            "boundary_samples_with_higher_value": [],
+            "peak_is_stable": true
+          },
+          "tow": {
+            "value": 150,
+            "coordinates": [
+              "tow/T0#44"
+            ],
+            "assured_phase": "slow",
+            "boundary_samples_with_higher_value": [],
+            "peak_is_stable": true
+          }
+        },
+        "joint_peak": {
+          "phase": "slow",
+          "values": {
+            "wheel": 24,
+            "tow": 150
+          },
+          "coordinates": {
+            "wheel": "wheel/W0#19",
+            "tow": "tow/T0#44"
+          },
+          "pair": {
+            "a": "wheel/W0#19",
+            "b": "tow/T0#44",
+            "min_distance_ms": 0.0,
+            "max_distance_ms": 12.051,
+            "center_delta_ms": 0.0,
+            "possible": true,
+            "assured": true,
+            "tolerance_ms": 35.0,
+            "a_phases": [
+              "slow"
+            ],
+            "b_phases": [
+              "slow"
+            ],
+            "a_assured_phase": "slow",
+            "b_assured_phase": "slow",
+            "same_phase_assured": true,
+            "common_possible_phases": [
+              "slow"
+            ],
+            "unique": true,
+            "confident_merge": true
+          },
+          "conclusion": "在工况 slow 内，wheel/W0#19=24 与 tow/T0#44=150 为允许误差 ±35.0ms 内唯一可保证对齐的同段联合峰值",
+          "provenance": [
+            "wheel/W0#19",
+            "tow/T0#44"
+          ]
+        },
+        "strongest_confident_pair": {
+          "a": "wheel/W0#18",
+          "b": "tow/T0#43",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 12.047,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0,
+          "a_phases": [
+            "slow"
+          ],
+          "b_phases": [
+            "slow"
+          ],
+          "a_assured_phase": "slow",
+          "b_assured_phase": "slow",
+          "same_phase_assured": true,
+          "common_possible_phases": [
+            "slow"
+          ],
+          "unique": true,
+          "confident_merge": true
+        },
+        "note": null
+      },
+      "blockers": [],
+      "holds": [
+        {
+          "code": "boundary_interval",
+          "device": "tow",
+          "phase": "slow",
+          "message": "tow/T0#45 时间区间 [10211.945, 10228.055] 跨越工况边界，可能工况=['slow', 'loaded']",
+          "coordinates": [
+            "tow/T0#45"
+          ],
+          "interval_ms": [
+            10211.945,
+            10228.055
+          ],
+          "await": [
+            "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+          ]
+        }
+      ],
+      "awaiting": [
+        "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+      ],
+      "citation_refs": [
+        {
+          "draft": "TR-9",
+          "issue_seq": 4,
+          "status": "upheld",
+          "needs_reverification": false
+        }
+      ]
+    },
+    {
+      "id": "loaded",
+      "start": 10225,
+      "end": 10600,
+      "status": "blocked",
+      "deliverable": false,
+      "joint_peak_verifiable": false,
+      "devices": {
+        "wheel": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [
+            "T0"
+          ],
+          "assured_samples": [
+            {
+              "coordinate": "tow/T0#46",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 46,
+              "value": 74,
+              "conflict": false,
+              "interval_ms": [
+                10251.935,
+                10268.065
+              ],
+              "mid_ms": 10260.0,
+              "interval_status": "anchored",
+              "assured_phase": "loaded",
+              "possible_phases": [
+                "loaded"
+              ],
+              "possible_locations": [
+                "loaded"
+              ],
+              "crosses_boundary": false,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "boundary_or_uncertain_samples": [
+            {
+              "coordinate": "tow/T0#45",
+              "device": "tow",
+              "boot": "T0",
+              "sample": 45,
+              "value": 82,
+              "conflict": false,
+              "interval_ms": [
+                10211.945,
+                10228.055
+              ],
+              "mid_ms": 10220.0,
+              "interval_status": "anchored",
+              "assured_phase": null,
+              "possible_phases": [
+                "slow",
+                "loaded"
+              ],
+              "possible_locations": [
+                "slow",
+                "loaded"
+              ],
+              "crosses_boundary": true,
+              "arrived_ms": null,
+              "lateness_ms": null,
+              "provenance": [
+                {
+                  "seq": 6,
+                  "packet": null,
+                  "arrived_ms": null,
+                  "refs": [],
+                  "retagged": false,
+                  "original_boot": null,
+                  "retag_seq": null
+                }
+              ]
+            }
+          ],
+          "count_assured": 1,
+          "continuity": [
+            {
+              "runs": [
+                {
+                  "first": 43,
+                  "last": 46,
+                  "count": 4
+                }
+              ],
+              "gaps": [],
+              "actual_range": {
+                "first": 43,
+                "last": 46
+              }
+            }
+          ],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [],
+      "phase_uncertain_pairs": [],
+      "weak_pairs": [],
+      "possible_pairs": [],
+      "peaks": {
+        "per_device": {
+          "wheel": null,
+          "tow": {
+            "value": 74,
+            "coordinates": [
+              "tow/T0#46"
+            ],
+            "assured_phase": "loaded",
+            "boundary_samples_with_higher_value": [
+              {
+                "coordinate": "tow/T0#45",
+                "value": 82,
+                "interval_ms": [
+                  10211.945,
+                  10228.055
+                ],
+                "possible_phases": [
+                  "slow",
+                  "loaded"
+                ]
+              }
+            ],
+            "peak_is_stable": false
+          }
+        },
+        "joint_peak": null,
+        "strongest_confident_pair": null,
+        "note": "各通道峰值样本未在允许误差内 assured 配对，不能作出多通道同段峰值结论"
+      },
+      "blockers": [
+        {
+          "code": "no_channel_evidence",
+          "device": "wheel",
+          "phase": "loaded",
+          "message": "wheel 在工况 loaded 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "wheel 在 loaded 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_confident_cross_channel_pair",
+          "phase": "loaded",
+          "message": "工况 loaded 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对",
+          "await": [
+            "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+          ]
+        }
+      ],
+      "holds": [
+        {
+          "code": "boundary_interval",
+          "device": "tow",
+          "phase": "loaded",
+          "message": "tow/T0#45 时间区间 [10211.945, 10228.055] 跨越工况边界，可能工况=['slow', 'loaded']",
+          "coordinates": [
+            "tow/T0#45"
+          ],
+          "interval_ms": [
+            10211.945,
+            10228.055
+          ],
+          "await": [
+            "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+          ]
+        }
+      ],
+      "awaiting": [
+        "wheel 在 loaded 时段的 batch 数值、close 交付或对应对时锚点",
+        "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界",
+        "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况"
+      ]
+    },
+    {
+      "id": "return",
+      "start": 20000,
+      "end": 20200,
+      "status": "blocked",
+      "deliverable": false,
+      "joint_peak_verifiable": false,
+      "devices": {
+        "wheel": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        },
+        "tow": {
+          "boots": [],
+          "assured_samples": [],
+          "boundary_or_uncertain_samples": [],
+          "count_assured": 0,
+          "continuity": [],
+          "interior_gaps": [],
+          "missing_declared": []
+        }
+      },
+      "confident_pairs": [],
+      "phase_uncertain_pairs": [],
+      "weak_pairs": [],
+      "possible_pairs": [],
+      "peaks": {
+        "per_device": {
+          "wheel": null,
+          "tow": null
+        },
+        "joint_peak": null,
+        "strongest_confident_pair": null,
+        "note": "各通道峰值样本未在允许误差内 assured 配对，不能作出多通道同段峰值结论"
+      },
+      "blockers": [
+        {
+          "code": "no_channel_evidence",
+          "device": "wheel",
+          "phase": "return",
+          "message": "wheel 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "wheel 在 return 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_channel_evidence",
+          "device": "tow",
+          "phase": "return",
+          "message": "tow 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+          "await": [
+            "tow 在 return 时段的 batch 数值、close 交付或对应对时锚点"
+          ]
+        },
+        {
+          "code": "no_confident_cross_channel_pair",
+          "phase": "return",
+          "message": "工况 return 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对",
+          "await": [
+            "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+          ]
+        }
+      ],
+      "holds": [],
+      "awaiting": [
+        "wheel 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+        "tow 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+        "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界"
+      ]
+    }
+  ],
+  "retag_impacts": [],
+  "citations": [
+    {
+      "issue_seq": 4,
+      "draft": "TR-9",
+      "cited_at_ms": 10310,
+      "cited_phase": "slow",
+      "sources": {
+        "wheel": "wheel/W0#19",
+        "tow": "tow/T0#44"
+      },
+      "basis_frozen_at_citation": {
+        "issue_seq": 4,
+        "cutoff_seq": 3,
+        "anchors_used": [
+          {
+            "device": "tow",
+            "boot": "T0",
+            "pulse": "s1",
+            "seq_sync": 3,
+            "seq_ground": 1
+          },
+          {
+            "device": "wheel",
+            "boot": "W0",
+            "pulse": "s1",
+            "seq_sync": 2,
+            "seq_ground": 1
+          }
+        ],
+        "schedule_phases_then": [
+          {
+            "id": "slow",
+            "start": 10000,
+            "end": 10225
+          },
+          {
+            "id": "loaded",
+            "start": 10225,
+            "end": 10600
+          },
+          {
+            "id": "return",
+            "start": 20000,
+            "end": 20200
+          }
+        ],
+        "handoffs_known_then": [],
+        "tolerance_ms": 35.0,
+        "sources": {
+          "wheel": {
+            "coordinate": "wheel/W0#19",
+            "present": true,
+            "value_as_originally_labeled": 24,
+            "interval_ms_at_citation_anchors": [
+              10171.973,
+              10188.027
+            ],
+            "interval_audit": [
+              {
+                "pulse": "s1",
+                "anchor_seq": 2,
+                "coordinate_tick": 258.0,
+                "delta_ticks": 18.0,
+                "interval_ms": [
+                  10171.973,
+                  10188.027
+                ]
+              }
+            ],
+            "interval_status": "anchored",
+            "assured_phase_under_schedule_then": "slow",
+            "possible_phases_under_schedule_then": [
+              "slow"
+            ],
+            "possible_locations": [
+              "slow"
+            ],
+            "crosses_boundary": false,
+            "channel_mapping_seqs": [
+              5
+            ],
+            "channel_mapping_in_stream_before_issue": false,
+            "note": "样本号→tick/值的 batch 记录 seq=[5] 在 issue seq4 之后才送入回放流；引用本身先给出了样本坐标，这里用原始标签台账补全映射，但对时区间只用引用前已送达的锚点"
+          },
+          "tow": {
+            "coordinate": "tow/T0#44",
+            "present": true,
+            "value_as_originally_labeled": 150,
+            "interval_ms_at_citation_anchors": [
+              10171.955,
+              10188.045
+            ],
+            "interval_audit": [
+              {
+                "pulse": "s1",
+                "anchor_seq": 3,
+                "coordinate_tick": 838.0,
+                "delta_ticks": 36.0,
+                "interval_ms": [
+                  10171.955,
+                  10188.045
+                ]
+              }
+            ],
+            "interval_status": "anchored",
+            "assured_phase_under_schedule_then": "slow",
+            "possible_phases_under_schedule_then": [
+              "slow"
+            ],
+            "possible_locations": [
+              "slow"
+            ],
+            "crosses_boundary": false,
+            "channel_mapping_seqs": [
+              6
+            ],
+            "channel_mapping_in_stream_before_issue": false,
+            "note": "样本号→tick/值的 batch 记录 seq=[6] 在 issue seq4 之后才送入回放流；引用本身先给出了样本坐标，这里用原始标签台账补全映射，但对时区间只用引用前已送达的锚点"
+          }
+        },
+        "pair": {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#44",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 16.072,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0
+        },
+        "geometric_basis_supported_cited_phase": true,
+        "assured_pair_at_citation": true,
+        "notes_zh": [],
+        "evidence_seqs_in_stream_before_issue": [
+          1,
+          2,
+          3
+        ]
+      },
+      "current_source_status": [
+        {
+          "device": "wheel",
+          "status": "upheld",
+          "coordinate": "wheel/W0#19",
+          "interval_ms": [
+            10175.994,
+            10184.006
+          ],
+          "assured_phase": "slow",
+          "possible_phases": [
+            "slow"
+          ]
+        },
+        {
+          "device": "tow",
+          "status": "upheld",
+          "coordinate": "tow/T0#44",
+          "interval_ms": [
+            10171.955,
+            10188.045
+          ],
+          "assured_phase": "slow",
+          "possible_phases": [
+            "slow"
+          ]
+        }
+      ],
+      "current_pair": {
+        "a": "wheel/W0#19",
+        "b": "tow/T0#44",
+        "min_distance_ms": 0.0,
+        "max_distance_ms": 12.051,
+        "center_delta_ms": 0.0,
+        "possible": true,
+        "assured": true,
+        "tolerance_ms": 35.0,
+        "a_phases": [
+          "slow"
+        ],
+        "b_phases": [
+          "slow"
+        ],
+        "a_assured_phase": "slow",
+        "b_assured_phase": "slow",
+        "same_phase_assured": true,
+        "common_possible_phases": [
+          "slow"
+        ],
+        "unique": true,
+        "confident_merge": true
+      },
+      "status": "upheld",
+      "needs_reverification": false,
+      "basis_supported_at_citation": true,
+      "trigger_evidence_seqs": [
+        7,
+        8
+      ],
+      "impact_summary_zh": "TR-9 引用的 slow 样本与通道依据在当前证据下仍然成立",
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "issue_seq": 4,
+      "draft": "TR-9",
+      "cited_at_ms": 10310,
+      "cited_phase": "slow",
+      "sources": {
+        "wheel": "wheel/W0#19",
+        "tow": "tow/T0#44"
+      },
+      "basis_frozen_at_citation": {
+        "issue_seq": 4,
+        "cutoff_seq": 3,
+        "anchors_used": [
+          {
+            "device": "tow",
+            "boot": "T0",
+            "pulse": "s1",
+            "seq_sync": 3,
+            "seq_ground": 1
+          },
+          {
+            "device": "wheel",
+            "boot": "W0",
+            "pulse": "s1",
+            "seq_sync": 2,
+            "seq_ground": 1
+          }
+        ],
+        "schedule_phases_then": [
+          {
+            "id": "slow",
+            "start": 10000,
+            "end": 10225
+          },
+          {
+            "id": "loaded",
+            "start": 10225,
+            "end": 10600
+          },
+          {
+            "id": "return",
+            "start": 20000,
+            "end": 20200
+          }
+        ],
+        "handoffs_known_then": [],
+        "tolerance_ms": 35.0,
+        "sources": {
+          "wheel": {
+            "coordinate": "wheel/W0#19",
+            "present": true,
+            "value_as_originally_labeled": 24,
+            "interval_ms_at_citation_anchors": [
+              10171.973,
+              10188.027
+            ],
+            "interval_audit": [
+              {
+                "pulse": "s1",
+                "anchor_seq": 2,
+                "coordinate_tick": 258.0,
+                "delta_ticks": 18.0,
+                "interval_ms": [
+                  10171.973,
+                  10188.027
+                ]
+              }
+            ],
+            "interval_status": "anchored",
+            "assured_phase_under_schedule_then": "slow",
+            "possible_phases_under_schedule_then": [
+              "slow"
+            ],
+            "possible_locations": [
+              "slow"
+            ],
+            "crosses_boundary": false,
+            "channel_mapping_seqs": [
+              5
+            ],
+            "channel_mapping_in_stream_before_issue": false,
+            "note": "样本号→tick/值的 batch 记录 seq=[5] 在 issue seq4 之后才送入回放流；引用本身先给出了样本坐标，这里用原始标签台账补全映射，但对时区间只用引用前已送达的锚点"
+          },
+          "tow": {
+            "coordinate": "tow/T0#44",
+            "present": true,
+            "value_as_originally_labeled": 150,
+            "interval_ms_at_citation_anchors": [
+              10171.955,
+              10188.045
+            ],
+            "interval_audit": [
+              {
+                "pulse": "s1",
+                "anchor_seq": 3,
+                "coordinate_tick": 838.0,
+                "delta_ticks": 36.0,
+                "interval_ms": [
+                  10171.955,
+                  10188.045
+                ]
+              }
+            ],
+            "interval_status": "anchored",
+            "assured_phase_under_schedule_then": "slow",
+            "possible_phases_under_schedule_then": [
+              "slow"
+            ],
+            "possible_locations": [
+              "slow"
+            ],
+            "crosses_boundary": false,
+            "channel_mapping_seqs": [
+              6
+            ],
+            "channel_mapping_in_stream_before_issue": false,
+            "note": "样本号→tick/值的 batch 记录 seq=[6] 在 issue seq4 之后才送入回放流；引用本身先给出了样本坐标，这里用原始标签台账补全映射，但对时区间只用引用前已送达的锚点"
+          }
+        },
+        "pair": {
+          "a": "wheel/W0#19",
+          "b": "tow/T0#44",
+          "min_distance_ms": 0.0,
+          "max_distance_ms": 16.072,
+          "center_delta_ms": 0.0,
+          "possible": true,
+          "assured": true,
+          "tolerance_ms": 35.0
+        },
+        "geometric_basis_supported_cited_phase": true,
+        "assured_pair_at_citation": true,
+        "notes_zh": [],
+        "evidence_seqs_in_stream_before_issue": [
+          1,
+          2,
+          3
+        ]
+      },
+      "current_source_status": [
+        {
+          "device": "wheel",
+          "status": "upheld",
+          "coordinate": "wheel/W0#19",
+          "interval_ms": [
+            10175.994,
+            10184.006
+          ],
+          "assured_phase": "slow",
+          "possible_phases": [
+            "slow"
+          ]
+        },
+        {
+          "device": "tow",
+          "status": "upheld",
+          "coordinate": "tow/T0#44",
+          "interval_ms": [
+            10171.955,
+            10188.045
+          ],
+          "assured_phase": "slow",
+          "possible_phases": [
+            "slow"
+          ]
+        }
+      ],
+      "current_pair": {
+        "a": "wheel/W0#19",
+        "b": "tow/T0#44",
+        "min_distance_ms": 0.0,
+        "max_distance_ms": 12.051,
+        "center_delta_ms": 0.0,
+        "possible": true,
+        "assured": true,
+        "tolerance_ms": 35.0,
+        "a_phases": [
+          "slow"
+        ],
+        "b_phases": [
+          "slow"
+        ],
+        "a_assured_phase": "slow",
+        "b_assured_phase": "slow",
+        "same_phase_assured": true,
+        "common_possible_phases": [
+          "slow"
+        ],
+        "unique": true,
+        "confident_merge": true
+      },
+      "status": "upheld",
+      "needs_reverification": false,
+      "basis_supported_at_citation": true,
+      "trigger_evidence_seqs": [
+        7,
+        8
+      ],
+      "impact_summary_zh": "TR-9 引用的 slow 样本与通道依据在当前证据下仍然成立",
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    }
+  ],
+  "waiting": [
+    {
+      "phase": "slow",
+      "severity": "hold",
+      "code": "boundary_interval",
+      "material": "边界附近误差更小的 ground 或新的 sync 锚点；在收窄前保留全部可能工况",
+      "coordinates": [
+        "tow/T0#45"
+      ]
+    },
+    {
+      "phase": "loaded",
+      "severity": "blocker",
+      "code": "no_channel_evidence",
+      "material": "wheel 在 loaded 时段的 batch 数值、close 交付或对应对时锚点",
+      "coordinates": []
+    },
+    {
+      "phase": "loaded",
+      "severity": "blocker",
+      "code": "no_confident_cross_channel_pair",
+      "material": "收窄对时区间的同步脉冲，或核对窗口/允许误差与工况边界",
+      "coordinates": []
+    },
+    {
+      "phase": "return",
+      "severity": "blocker",
+      "code": "no_channel_evidence",
+      "material": "wheel 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+      "coordinates": []
+    },
+    {
+      "phase": "return",
+      "severity": "blocker",
+      "code": "no_channel_evidence",
+      "material": "tow 在 return 时段的 batch 数值、close 交付或对应对时锚点",
+      "coordinates": []
+    }
+  ],
+  "verdicts": {
+    "slow": "deliverable_with_holds",
+    "loaded": "blocked",
+    "return": "blocked"
+  }
+}

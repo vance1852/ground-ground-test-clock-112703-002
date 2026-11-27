@@ -1,0 +1,827 @@
+{
+  "schema": "trialdesk.diff/v1",
+  "old_upto_seq": 14,
+  "new_upto_seq": 24,
+  "change_count": 36,
+  "changes": [
+    {
+      "kind": "evidence_range",
+      "summary_zh": "证据范围 seq≤14（14 行） → seq≤24（24 行）",
+      "before": {
+        "upto_seq": 14
+      },
+      "after": {
+        "upto_seq": 24
+      },
+      "provenance": []
+    },
+    {
+      "kind": "phase_schedule",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 时间窗 [10225, 10600] → [10174, 10600]",
+      "before": {
+        "id": "loaded",
+        "start": 10225,
+        "end": 10600
+      },
+      "after": {
+        "id": "loaded",
+        "start": 10174,
+        "end": 10600
+      },
+      "provenance": [
+        "handoff seq 15"
+      ]
+    },
+    {
+      "kind": "phase_schedule",
+      "phase": "slow",
+      "summary_zh": "工况 slow 时间窗 [10000, 10225] → [10000, 10174]",
+      "before": {
+        "id": "slow",
+        "start": 10000,
+        "end": 10225
+      },
+      "after": {
+        "id": "slow",
+        "start": 10000,
+        "end": 10174
+      },
+      "provenance": [
+        "handoff seq 15"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "tow/T1#1",
+      "summary_zh": "新增样本 tow/T1#1=81，区间 [19998.0, 20002.0]，保证工况=None，可能=['return']",
+      "after": {
+        "coordinate": "tow/T1#1",
+        "device": "tow",
+        "boot": "T1",
+        "sample": 1,
+        "value": 81,
+        "conflict": false,
+        "interval_ms": [
+          19998.0,
+          20002.0
+        ],
+        "mid_ms": 20000.0,
+        "interval_status": "anchored",
+        "assured_phase": null,
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return",
+          "__outside__"
+        ],
+        "crosses_boundary": true,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 20,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              18
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "tow/T1#1"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "tow/T1#2",
+      "summary_zh": "新增样本 tow/T1#2=84，区间 [20047.987, 20052.013]，保证工况=return，可能=['return']",
+      "after": {
+        "coordinate": "tow/T1#2",
+        "device": "tow",
+        "boot": "T1",
+        "sample": 2,
+        "value": 84,
+        "conflict": false,
+        "interval_ms": [
+          20047.987,
+          20052.013
+        ],
+        "mid_ms": 20050.0,
+        "interval_status": "anchored",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 20,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              18
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "tow/T1#2"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "tow/T1#3",
+      "summary_zh": "新增样本 tow/T1#3=70，区间 [20097.975, 20102.025]，保证工况=return，可能=['return']",
+      "after": {
+        "coordinate": "tow/T1#3",
+        "device": "tow",
+        "boot": "T1",
+        "sample": 3,
+        "value": 70,
+        "conflict": false,
+        "interval_ms": [
+          20097.975,
+          20102.025
+        ],
+        "mid_ms": 20100.0,
+        "interval_status": "anchored",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 20,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              18
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "tow/T1#3"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "tow/T1#4",
+      "summary_zh": "新增样本 tow/T1#4=62，区间 [20147.963, 20152.037]，保证工况=return，可能=['return']",
+      "after": {
+        "coordinate": "tow/T1#4",
+        "device": "tow",
+        "boot": "T1",
+        "sample": 4,
+        "value": 62,
+        "conflict": false,
+        "interval_ms": [
+          20147.963,
+          20152.037
+        ],
+        "mid_ms": 20150.0,
+        "interval_status": "anchored",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 20,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              18
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "tow/T1#4"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "tow/T1#5",
+      "summary_zh": "新增样本 tow/T1#5=45，区间 [20197.95, 20202.05]，保证工况=None，可能=['return']",
+      "after": {
+        "coordinate": "tow/T1#5",
+        "device": "tow",
+        "boot": "T1",
+        "sample": 5,
+        "value": 45,
+        "conflict": false,
+        "interval_ms": [
+          20197.95,
+          20202.05
+        ],
+        "mid_ms": 20200.0,
+        "interval_status": "anchored",
+        "assured_phase": null,
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return",
+          "__outside__"
+        ],
+        "crosses_boundary": true,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 20,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              18
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "tow/T1#5"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "wheel/W0#21",
+      "summary_zh": "新增样本 wheel/W0#21=16，区间 [10255.994, 10264.006]，保证工况=loaded，可能=['loaded']",
+      "after": {
+        "coordinate": "wheel/W0#21",
+        "device": "wheel",
+        "boot": "W0",
+        "sample": 21,
+        "value": 16,
+        "conflict": false,
+        "interval_ms": [
+          10255.994,
+          10264.006
+        ],
+        "mid_ms": 10260.0,
+        "interval_status": "anchored",
+        "assured_phase": "loaded",
+        "possible_phases": [
+          "loaded"
+        ],
+        "possible_locations": [
+          "loaded"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": 20840,
+        "lateness_ms": 10575.994,
+        "provenance": [
+          {
+            "seq": 23,
+            "packet": "w-77",
+            "arrived_ms": 20840,
+            "refs": [],
+            "retagged": true,
+            "original_boot": "W1",
+            "retag_seq": 24
+          }
+        ]
+      },
+      "provenance": [
+        "wheel/W0#21"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "wheel/W1#4",
+      "summary_zh": "新增样本 wheel/W1#4=11，区间 [20147.978, 20152.022]，保证工况=return，可能=['return']",
+      "after": {
+        "coordinate": "wheel/W1#4",
+        "device": "wheel",
+        "boot": "W1",
+        "sample": 4,
+        "value": 11,
+        "conflict": false,
+        "interval_ms": [
+          20147.978,
+          20152.022
+        ],
+        "mid_ms": 20150.0,
+        "interval_status": "anchored",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 19,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              17
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "wheel/W1#4"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "wheel/W1#5",
+      "summary_zh": "新增样本 wheel/W1#5=10，区间 [20197.97, 20202.03]，保证工况=None，可能=['return']",
+      "after": {
+        "coordinate": "wheel/W1#5",
+        "device": "wheel",
+        "boot": "W1",
+        "sample": 5,
+        "value": 10,
+        "conflict": false,
+        "interval_ms": [
+          20197.97,
+          20202.03
+        ],
+        "mid_ms": 20200.0,
+        "interval_status": "anchored",
+        "assured_phase": null,
+        "possible_phases": [
+          "return"
+        ],
+        "possible_locations": [
+          "return",
+          "__outside__"
+        ],
+        "crosses_boundary": true,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 19,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              17
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "wheel/W1#5"
+      ]
+    },
+    {
+      "kind": "sample_added",
+      "coordinate": "wheel/W1#6",
+      "summary_zh": "新增样本 wheel/W1#6=9，区间 [20247.963, 20252.037]，保证工况=None，可能=[]",
+      "after": {
+        "coordinate": "wheel/W1#6",
+        "device": "wheel",
+        "boot": "W1",
+        "sample": 6,
+        "value": 9,
+        "conflict": false,
+        "interval_ms": [
+          20247.963,
+          20252.037
+        ],
+        "mid_ms": 20250.0,
+        "interval_status": "anchored",
+        "assured_phase": null,
+        "possible_phases": [],
+        "possible_locations": [
+          "__outside__"
+        ],
+        "crosses_boundary": false,
+        "arrived_ms": null,
+        "lateness_ms": null,
+        "provenance": [
+          {
+            "seq": 19,
+            "packet": null,
+            "arrived_ms": null,
+            "refs": [
+              17
+            ],
+            "retagged": false,
+            "original_boot": null,
+            "retag_seq": null
+          }
+        ]
+      },
+      "provenance": [
+        "wheel/W1#6"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "tow/T0#44",
+      "fields": [
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 tow/T0#44 的 ['assured_phase', 'possible_phases'] 发生变化：{'assured_phase': 'slow', 'possible_phases': ['slow']} → {'assured_phase': 'loaded', 'possible_phases': ['loaded']}",
+      "before": {
+        "assured_phase": "slow",
+        "possible_phases": [
+          "slow"
+        ]
+      },
+      "after": {
+        "assured_phase": "loaded",
+        "possible_phases": [
+          "loaded"
+        ]
+      },
+      "provenance": [
+        "tow/T0#44"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "tow/T0#45",
+      "fields": [
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 tow/T0#45 的 ['assured_phase', 'possible_phases'] 发生变化：{'assured_phase': 'slow', 'possible_phases': ['slow']} → {'assured_phase': 'loaded', 'possible_phases': ['loaded']}",
+      "before": {
+        "assured_phase": "slow",
+        "possible_phases": [
+          "slow"
+        ]
+      },
+      "after": {
+        "assured_phase": "loaded",
+        "possible_phases": [
+          "loaded"
+        ]
+      },
+      "provenance": [
+        "tow/T0#45"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "wheel/W0#19",
+      "fields": [
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 wheel/W0#19 的 ['assured_phase', 'possible_phases'] 发生变化：{'assured_phase': 'slow', 'possible_phases': ['slow']} → {'assured_phase': 'loaded', 'possible_phases': ['loaded']}",
+      "before": {
+        "assured_phase": "slow",
+        "possible_phases": [
+          "slow"
+        ]
+      },
+      "after": {
+        "assured_phase": "loaded",
+        "possible_phases": [
+          "loaded"
+        ]
+      },
+      "provenance": [
+        "wheel/W0#19"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "wheel/W0#20",
+      "fields": [
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 wheel/W0#20 的 ['assured_phase', 'possible_phases'] 发生变化：{'assured_phase': 'slow', 'possible_phases': ['slow']} → {'assured_phase': 'loaded', 'possible_phases': ['loaded']}",
+      "before": {
+        "assured_phase": "slow",
+        "possible_phases": [
+          "slow"
+        ]
+      },
+      "after": {
+        "assured_phase": "loaded",
+        "possible_phases": [
+          "loaded"
+        ]
+      },
+      "provenance": [
+        "wheel/W0#20"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "wheel/W1#1",
+      "fields": [
+        "interval_ms",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 wheel/W1#1 的 ['interval_ms', 'possible_phases'] 发生变化：{'interval_ms': None, 'possible_phases': []} → {'interval_ms': '[19998.0, 20002.0]ms', 'possible_phases': ['return']}",
+      "before": {
+        "interval_ms": null,
+        "possible_phases": []
+      },
+      "after": {
+        "interval_ms": "[19998.0, 20002.0]ms",
+        "possible_phases": [
+          "return"
+        ]
+      },
+      "provenance": [
+        "wheel/W1#1"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "wheel/W1#2",
+      "fields": [
+        "interval_ms",
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 wheel/W1#2 的 ['interval_ms', 'assured_phase', 'possible_phases'] 发生变化：{'interval_ms': None, 'assured_phase': None, 'possible_phases': []} → {'interval_ms': '[20047.993, 20052.007]ms', 'assured_phase': 'return', 'possible_phases': ['return']}",
+      "before": {
+        "interval_ms": null,
+        "assured_phase": null,
+        "possible_phases": []
+      },
+      "after": {
+        "interval_ms": "[20047.993, 20052.007]ms",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ]
+      },
+      "provenance": [
+        "wheel/W1#2"
+      ]
+    },
+    {
+      "kind": "sample_disposition",
+      "coordinate": "wheel/W1#3",
+      "fields": [
+        "interval_ms",
+        "assured_phase",
+        "possible_phases"
+      ],
+      "summary_zh": "样本 wheel/W1#3 的 ['interval_ms', 'assured_phase', 'possible_phases'] 发生变化：{'interval_ms': None, 'assured_phase': None, 'possible_phases': []} → {'interval_ms': '[20097.985, 20102.015]ms', 'assured_phase': 'return', 'possible_phases': ['return']}",
+      "before": {
+        "interval_ms": null,
+        "assured_phase": null,
+        "possible_phases": []
+      },
+      "after": {
+        "interval_ms": "[20097.985, 20102.015]ms",
+        "assured_phase": "return",
+        "possible_phases": [
+          "return"
+        ]
+      },
+      "provenance": [
+        "wheel/W1#3"
+      ]
+    },
+    {
+      "kind": "phase_status",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 交验状态 blocked → deliverable",
+      "before": "blocked",
+      "after": "deliverable",
+      "provenance": [
+        "loaded"
+      ]
+    },
+    {
+      "kind": "phase_readiness",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 保留/阻塞项变化；新增 0 项，解除 2 项",
+      "added": [],
+      "resolved": [
+        "no_channel_evidence:wheel 在工况 loaded 没有任何可定位且保证在段内的实际 batch 样本",
+        "no_confident_cross_channel_pair:工况 loaded 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对"
+      ],
+      "provenance": [
+        "loaded"
+      ]
+    },
+    {
+      "kind": "joint_peak",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 联合峰值坐标 None → {'wheel': 'wheel/W0#19', 'tow': 'tow/T0#44'}",
+      "before": null,
+      "after": {
+        "wheel": "wheel/W0#19",
+        "tow": "tow/T0#44"
+      },
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 新增可保证对齐样本对 wheel/W0#19|tow/T0#44",
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 新增可保证对齐样本对 wheel/W0#20|tow/T0#45",
+      "provenance": [
+        "wheel/W0#20",
+        "tow/T0#45"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "loaded",
+      "summary_zh": "工况 loaded 新增可保证对齐样本对 wheel/W0#21|tow/T0#46",
+      "provenance": [
+        "wheel/W0#21",
+        "tow/T0#46"
+      ]
+    },
+    {
+      "kind": "phase_status",
+      "phase": "return",
+      "summary_zh": "工况 return 交验状态 blocked → deliverable_with_holds",
+      "before": "blocked",
+      "after": "deliverable_with_holds",
+      "provenance": [
+        "return"
+      ]
+    },
+    {
+      "kind": "phase_readiness",
+      "phase": "return",
+      "summary_zh": "工况 return 保留/阻塞项变化；新增 4 项，解除 3 项",
+      "added": [
+        "boundary_interval:tow/T1#1 时间区间 [19998.0, 20002.0] 跨越工况边界，可能工况=['return', '__outside__']",
+        "boundary_interval:tow/T1#5 时间区间 [20197.95, 20202.05] 跨越工况边界，可能工况=['return', '__outside__']",
+        "boundary_interval:wheel/W1#1 时间区间 [19998.0, 20002.0] 跨越工况边界，可能工况=['return', '__outside__']",
+        "boundary_interval:wheel/W1#5 时间区间 [20197.97, 20202.03] 跨越工况边界，可能工况=['return', '__outside__']"
+      ],
+      "resolved": [
+        "no_channel_evidence:wheel 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+        "no_channel_evidence:tow 在工况 return 没有任何可定位且保证在段内的实际 batch 样本",
+        "no_confident_cross_channel_pair:工况 return 内没有在 ±35.0ms 内可唯一保证对齐、且双方都保证属于本工况的通道样本对"
+      ],
+      "provenance": [
+        "tow/T1#1",
+        "tow/T1#5",
+        "wheel/W1#1",
+        "wheel/W1#5"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "return",
+      "summary_zh": "工况 return 新增可保证对齐样本对 wheel/W1#2|tow/T1#2",
+      "provenance": [
+        "wheel/W1#2",
+        "tow/T1#2"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "return",
+      "summary_zh": "工况 return 新增可保证对齐样本对 wheel/W1#3|tow/T1#3",
+      "provenance": [
+        "wheel/W1#3",
+        "tow/T1#3"
+      ]
+    },
+    {
+      "kind": "confident_pair_added",
+      "phase": "return",
+      "summary_zh": "工况 return 新增可保证对齐样本对 wheel/W1#4|tow/T1#4",
+      "provenance": [
+        "wheel/W1#4",
+        "tow/T1#4"
+      ]
+    },
+    {
+      "kind": "phase_readiness",
+      "phase": "slow",
+      "summary_zh": "工况 slow 保留/阻塞项变化；新增 1 项，解除 1 项",
+      "added": [
+        "citation_needs_reverification:正式引用 TR-9(issue seq 4) 的结论受新证据影响：wheel wheel/W0#19 当前唯一保证属于 loaded，不再属于引用工况 slow；tow tow/T0#44 当前唯一保证属于 loaded，不再属于引用工况 slow"
+      ],
+      "resolved": [
+        "close_without_values:close(seq 10) 声明 W0#17..21 已交付，但缺少数值样本 [21]"
+      ],
+      "provenance": [
+        "tow/T0#44",
+        "wheel/W0#19"
+      ]
+    },
+    {
+      "kind": "joint_peak",
+      "phase": "slow",
+      "summary_zh": "工况 slow 联合峰值坐标 {'wheel': 'wheel/W0#19', 'tow': 'tow/T0#44'} → {'wheel': 'wheel/W0#18', 'tow': 'tow/T0#43'}",
+      "before": {
+        "wheel": "wheel/W0#19",
+        "tow": "tow/T0#44"
+      },
+      "after": {
+        "wheel": "wheel/W0#18",
+        "tow": "tow/T0#43"
+      },
+      "provenance": [
+        "wheel/W0#18",
+        "tow/T0#43"
+      ]
+    },
+    {
+      "kind": "confident_pair_removed",
+      "phase": "slow",
+      "summary_zh": "工况 slow 失去可保证对齐样本对 wheel/W0#19|tow/T0#44",
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    },
+    {
+      "kind": "confident_pair_removed",
+      "phase": "slow",
+      "summary_zh": "工况 slow 失去可保证对齐样本对 wheel/W0#20|tow/T0#45",
+      "provenance": [
+        "wheel/W0#20",
+        "tow/T0#45"
+      ]
+    },
+    {
+      "kind": "citation_impact",
+      "draft": "TR-9",
+      "summary_zh": "正式引用 TR-9 复核结论 upheld → affected：wheel wheel/W0#19 当前唯一保证属于 loaded，不再属于引用工况 slow；tow tow/T0#44 当前唯一保证属于 loaded，不再属于引用工况 slow",
+      "before": "upheld",
+      "after": "affected",
+      "trigger_evidence_seqs": [
+        7,
+        8,
+        9,
+        15
+      ],
+      "provenance": [
+        "wheel/W0#19",
+        "tow/T0#44"
+      ]
+    },
+    {
+      "kind": "retag",
+      "seq": 24,
+      "summary_zh": "包 w-77 开机号由 W1 更正为 W0：片段 wheel/W1#21 移至 wheel/W0#21，相关工况 ['loaded'] 需重新交验",
+      "provenance": [
+        "wheel/W1#21",
+        "wheel/W0#21"
+      ],
+      "citations_affected": []
+    }
+  ]
+}
